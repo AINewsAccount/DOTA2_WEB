@@ -177,15 +177,15 @@
         },
         "library_hero": {
           "image2x": {
-            "english": "9742a58b953b0b2e00ad790de09cb86a7a8eeacd/library_hero_2x.jpg"
+            "english": "64c87dbd90ae6095132729779fb7122481fe817c/library_hero_2x.jpg"
           },
           "image": {
-            "english": "9742a58b953b0b2e00ad790de09cb86a7a8eeacd/library_hero.jpg"
+            "english": "64c87dbd90ae6095132729779fb7122481fe817c/library_hero.jpg"
           }
         },
         "library_hero_blur": {
           "image": {
-            "english": "9742a58b953b0b2e00ad790de09cb86a7a8eeacd/library_hero_blur.jpg"
+            "english": "64c87dbd90ae6095132729779fb7122481fe817c/library_hero_blur.jpg"
           }
         },
         "library_logo": {
@@ -211,7 +211,7 @@
           }
         }
       },
-      "store_asset_mtime": "1796786198",
+      "store_asset_mtime": "1796860520",
       "associations": {
         "0": {
           "type": "developer",
@@ -501,9 +501,9 @@
       "373301": {
         "manifests": {
           "public": {
-            "gid": "5654765159331327408",
-            "size": "5761369455",
-            "download": "3669927568"
+            "gid": "3474011342122577321",
+            "size": "5766206867",
+            "download": "3683951920"
           }
         }
       },
@@ -546,9 +546,9 @@
       "381455": {
         "manifests": {
           "public": {
-            "gid": "1545974795836491550",
-            "size": "67959128175",
-            "download": "30666728336"
+            "gid": "6927001260343673372",
+            "size": "67952035760",
+            "download": "30649417888"
           }
         }
       },
@@ -571,9 +571,9 @@
         },
         "manifests": {
           "public": {
-            "gid": "3191595361014567235",
-            "size": "691838760",
-            "download": "204397536"
+            "gid": "4817604364637611683",
+            "size": "691845928",
+            "download": "204389040"
           }
         }
       },
@@ -583,9 +583,9 @@
         },
         "manifests": {
           "public": {
-            "gid": "1013426010982386853",
-            "size": "658704677",
-            "download": "302843584"
+            "gid": "3987501143307866201",
+            "size": "658704701",
+            "download": "302848864"
           }
         }
       },
@@ -604,9 +604,9 @@
         },
         "manifests": {
           "public": {
-            "gid": "6294229831789177450",
-            "size": "815573691",
-            "download": "329509344"
+            "gid": "5860601107168645505",
+            "size": "815580507",
+            "download": "329488992"
           }
         }
       },
@@ -667,9 +667,9 @@
         "dlcappid": "313250",
         "manifests": {
           "public": {
-            "gid": "3706020394170097698",
-            "size": "6074247886",
-            "download": "1654083984"
+            "gid": "7164003963594129579",
+            "size": "6074249676",
+            "download": "1654084448"
           }
         }
       },
@@ -717,9 +717,9 @@
       },
       "branches": {
         "public": {
-          "buildid": "27271965",
-          "timeupdated": "1796854063",
-          "timebuildupdated": "1796853549"
+          "buildid": "27279890",
+          "timeupdated": "1796881626",
+          "timebuildupdated": "1796880630"
         }
       },
       "privatebranches": "1",
@@ -730,8 +730,8 @@
       "maxnumfiles": "2000"
     },
     "_missing_token": false,
-    "_change_number": 42032112,
-    "_sha": "c2f4ae5edf25957f3effe96a049d59d1851ea5e0",
+    "_change_number": 42043655,
+    "_sha": "4fca54e6946ecf755e0a9fa2f2c69e60f4599c6e",
     "_size": 16234
   }
 }

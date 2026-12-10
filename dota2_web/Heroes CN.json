@@ -1515,6 +1515,18 @@
         "crops_img": "https://static.pwesports.cn/esportsadmin/DOTA2/herolist/crops/kez.png"
       },
       {
+        "id": 150,
+        "name": "npc_dota_hero_bex",
+        "name_loc": "贝格至友",
+        "name_english_loc": "Bex & Bogg",
+        "primary_attr": 2,
+        "complexity": 2,
+        "index_img": "https://static.pwesports.cn/esportsadmin/DOTA2/bex2026/2026-12-10/middle.png",
+        "top_img": "https://static.pwesports.cn/esportsadmin/DOTA2/bex2026/2026-12-10/top.png",
+        "top_video": "https://cdn.steamstatic.com/apps/dota2/videos/dota_react/heroes/renders/bex.webm",
+        "crops_img": "https://static.pwesports.cn/esportsadmin/DOTA2/bex2026/2026-12-10/bex_next.png"
+      },
+      {
         "id": 155,
         "name": "npc_dota_hero_largo",
         "name_loc": "朗戈",
