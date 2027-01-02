@@ -7233,6 +7233,7 @@
 3488100 - Deadlock Experimental Server | [v] 2399 => 2401 | 2026-12-19 12:31:09 (UTC+3)
 3488100 - Deadlock Experimental Server | [v] 2401 => 2402 | 2026-12-20 02:10:18 (UTC+3)
 3488100 - Deadlock Experimental Server | [v] 2402 => 2408 | 2027-01-02 05:21:55 (UTC+3)
+3488100 - Deadlock Experimental Server | [v] 2408 => 2410 | 2027-01-02 19:25:08 (UTC+3)
 3488100 - Dota 2 Hidden Server | [v] None => 5 | 2025-01-29 12:35:19 (UTC+3)
 3488100 - Dota 2 Hidden Server | [v] 5 => 6 | 2025-01-29 23:24:27 (UTC+3)
 3488100 - Dota 2 Hidden Server | [v] 6 => 7 | 2025-01-31 22:21:07 (UTC+3)
